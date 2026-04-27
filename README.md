@@ -1,4 +1,4 @@
-# -Site-HTML-CSS-B-sico
+# Site-HTML-CSS-Basico
  🌐 Projeto – Site Web (HTML e CSS)
 Este projeto consiste no desenvolvimento de um site simples utilizando HTML e CSS, criado como atividade da disciplina de Programação Web. O objetivo principal foi praticar os conceitos básicos de estruturação de páginas e estilização utilizando tecnologias fundamentais do desenvolvimento front-end.
 O layout do site foi inicialmente planejado e prototipado no Figma, uma ferramenta colaborativa utilizada para design de interfaces e prototipagem de sites e aplicações, permitindo visualizar a estrutura e a aparência da página antes da implementação em código.
